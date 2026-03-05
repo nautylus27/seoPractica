@@ -1,0 +1,78 @@
+[debug] [2026-03-05T20:06:28.844Z] ----------------------------------------------------------------------
+[debug] [2026-03-05T20:06:28.852Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\israel.tarazona_prag\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2026-03-05T20:06:28.852Z] CLI Version:   15.8.0
+[debug] [2026-03-05T20:06:28.852Z] Platform:      win32
+[debug] [2026-03-05T20:06:28.852Z] Node Version:  v22.14.0
+[debug] [2026-03-05T20:06:28.852Z] Time:          Thu Mar 05 2026 15:06:28 GMT-0500 (hora estándar de Colombia)
+[debug] [2026-03-05T20:06:28.852Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\pragma_assessment\seoPractica
+
+Before we get started, keep in mind:
+
+  * You are currently outside your home directory
+  * You are initializing within an existing Firebase project directory
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-03-05T20:06:49.501Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-05T20:06:49.501Z] > authorizing via signed-in user (israeltarazona@gmail.com)
+[debug] [2026-03-05T20:06:49.502Z] Checked if tokens are valid: true, expires at: 1772743875690
+[debug] [2026-03-05T20:06:49.503Z] Checked if tokens are valid: true, expires at: 1772743875690
+[debug] [2026-03-05T20:06:49.503Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/seo-pragma-practica [none]
+[debug] [2026-03-05T20:06:50.055Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/seo-pragma-practica 200
+[debug] [2026-03-05T20:06:50.055Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/seo-pragma-practica {"projectId":"seo-pragma-practica","projectNumber":"306032719133","displayName":"seo-pragma-practica","name":"projects/seo-pragma-practica","resources":{"hostingSite":"seo-pragma-practica"},"state":"ACTIVE","etag":"1_bdccb98c-3aeb-4166-acf2-00cf3df8744f"}
+[info] i  Using project seo-pragma-practica (seo-pragma-practica) . 
+[info] 
+=== Hosting Setup
+[debug] [2026-03-05T20:06:50.088Z] Checked if tokens are valid: true, expires at: 1772743875690
+[debug] [2026-03-05T20:06:50.088Z] Checked if tokens are valid: true, expires at: 1772743875690
+[debug] [2026-03-05T20:06:50.088Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/seo-pragma-practica [none]
+[debug] [2026-03-05T20:06:50.354Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/seo-pragma-practica 200
+[debug] [2026-03-05T20:06:50.355Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/seo-pragma-practica {"projectId":"seo-pragma-practica","projectNumber":"306032719133","displayName":"seo-pragma-practica","name":"projects/seo-pragma-practica","resources":{"hostingSite":"seo-pragma-practica"},"state":"ACTIVE","etag":"1_bdccb98c-3aeb-4166-acf2-00cf3df8744f"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 
+[info] 
+[info] i  Detected a .git folder at C:\pragma_assessment\seoPractica 
+[info] i  Authorizing with GitHub to upload your service account to a GitHub repository's secrets store. 
+[info] 
+[info] Visit this URL on this device to log in:
+[info] https://github.com/login/oauth/authorize?client_id=89cf50f02ac6aaed3484&state=732983429&redirect_uri=http%3A%2F%2Flocalhost%3A9005&scope=read%3Auser%20repo%20public_repo
+[info] 
+[info] Waiting for authentication...
+[debug] [2026-03-05T20:07:28.384Z] >>> [apiv2][query] POST https://github.com/login/oauth/access_token [none]
+[debug] [2026-03-05T20:07:28.384Z] >>> [apiv2][body] POST https://github.com/login/oauth/access_token [stream]
+[debug] [2026-03-05T20:07:28.839Z] <<< [apiv2][status] POST https://github.com/login/oauth/access_token 200
+[debug] [2026-03-05T20:07:28.839Z] <<< [apiv2][body] POST https://github.com/login/oauth/access_token {"access_token":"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","token_type":"bearer","scope":"read:user,repo"}
+[debug] [2026-03-05T20:07:28.850Z] >>> [apiv2][query] GET https://api.github.com/user [none]
+[debug] [2026-03-05T20:07:29.260Z] <<< [apiv2][status] GET https://api.github.com/user 200
+[debug] [2026-03-05T20:07:29.260Z] <<< [apiv2][body] GET https://api.github.com/user {"login":"nautylus27","id":18723018,"node_id":"MDQ6VXNlcjE4NzIzMDE4","avatar_url":"https://avatars.githubusercontent.com/u/18723018?v=4","gravatar_id":"","url":"https://api.github.com/users/nautylus27","html_url":"https://github.com/nautylus27","followers_url":"https://api.github.com/users/nautylus27/followers","following_url":"https://api.github.com/users/nautylus27/following{/other_user}","gists_url":"https://api.github.com/users/nautylus27/gists{/gist_id}","starred_url":"https://api.github.com/users/nautylus27/starred{/owner}{/repo}","subscriptions_url":"https://api.github.com/users/nautylus27/subscriptions","organizations_url":"https://api.github.com/users/nautylus27/orgs","repos_url":"https://api.github.com/users/nautylus27/repos","events_url":"https://api.github.com/users/nautylus27/events{/privacy}","received_events_url":"https://api.github.com/users/nautylus27/received_events","type":"User","user_view_type":"private","site_admin":false,"name":null,"company":null,"blog":"","location":null,"email":null,"hireable":null,"bio":null,"twitter_username":null,"notification_email":null,"public_repos":5,"public_gists":0,"followers":0,"following":0,"created_at":"2016-04-28T15:34:40Z","updated_at":"2026-03-05T20:07:24Z","private_gists":0,"total_private_repos":0,"owned_private_repos":0,"disk_usage":69227,"collaborators":0,"two_factor_authentication":false,"plan":{"name":"free","space":976562499,"collaborators":0,"private_repos":10000}}
+[info] 
+[info] +  Success! Logged into GitHub as nautylus27 
+[info] 
+[debug] [2026-03-05T20:17:52.593Z] >>> [apiv2][query] GET https://api.github.com/repos/israeltarazona-droid/seoPractica/actions/secrets/public-key type=owner
+[debug] [2026-03-05T20:17:52.973Z] <<< [apiv2][status] GET https://api.github.com/repos/israeltarazona-droid/seoPractica/actions/secrets/public-key 403
+[debug] [2026-03-05T20:17:52.973Z] <<< [apiv2][body] GET https://api.github.com/repos/israeltarazona-droid/seoPractica/actions/secrets/public-key {"message":"You must have repository read permissions or have the repository secrets fine-grained permission.","documentation_url":"https://docs.github.com/rest/actions/secrets#get-a-repository-public-key","status":"403"}
+[info] 
+[info] 
+[error] !  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 
